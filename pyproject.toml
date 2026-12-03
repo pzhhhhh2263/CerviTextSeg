@@ -1,0 +1,25 @@
+[project]
+name = "cervitextseg"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Text-guided cervical cancer clinical target volume segmentation"
+readme = "README.md"
+license = { file = "LICENSE" }
+dependencies = [
+    "torch>=2.0,<3.0",
+    "nnunetv2>=2.6",
+    "acvl-utils>=0.2.3,<0.3",
+    "dynamic-network-architectures>=0.4.1,<0.5",
+    "numpy>=1.24",
+    "positional-encodings",
+    "einops",
+    "transformers>=4.54.0,<5",
+]
+
+[build-system]
+requires = ["setuptools>=67.8.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cervitextseg*"]
